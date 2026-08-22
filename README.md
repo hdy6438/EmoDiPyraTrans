@@ -1,11 +1,12 @@
 # Graph Learning for Cross-Subject, Cross-Population EEG Emotion Decoding and Model-Derived Spatial-Spectral Neural Signatures
 
-**Dongyi He**<sup>1,2</sup>, **Bin Jiang**<sup>1</sup>, **Xiangkai Wang**<sup>1</sup>, **Yun Zhao**<sup>3</sup>, **Hongjie Yan**<sup>4</sup>, **Wai Ting Siok**<sup>2</sup>, **Nizhuan Wang**<sup>2</sup>
+**Dongyi He**<sup>1,2</sup>, **Bin Jiang**<sup>1</sup>, **Xiangkai Wang**<sup>1</sup>, **Yun Zhao**<sup>3</sup>, **Gen Li**<sup>4</sup>, **Hongjie Yan**<sup>5</sup>, **Wai Ting Siok**<sup>2</sup>, **Nizhuan Wang**<sup>2</sup>
 
 <sup>1</sup> School of Artificial Intelligence, Chongqing University of Technology, Chongqing 400054, China  
 <sup>2</sup> Department of Language Science and Technology, The Hong Kong Polytechnic University, Hung Hom 999077, Hong Kong SAR, China  
 <sup>3</sup> School of Smart Health, Chongqing Polytechnic University of Electronic Technology, Chongqing 401331, China  
-<sup>4</sup> Affiliated Lianyungang Hospital of Xuzhou Medical University, Lianyungang 222002, China
+<sup>4</sup> School of Pharmacy and Bioengineering, Chongqing University of Technology, Chongqing 400054, China  
+<sup>5</sup> Affiliated Lianyungang Hospital of Xuzhou Medical University, Lianyungang 222002, China
 
 **Correspondence:** jb20200132@cqut.edu.cn (B. Jiang); wangnizhuan1120@gmail.com (N. Wang)
 
